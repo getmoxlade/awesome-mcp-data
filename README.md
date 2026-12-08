@@ -101,6 +101,7 @@ or published by the data provider itself. Every link resolved when added.
 - [quantumproxies-mcp](https://github.com/quantumproxies/quantumproxies-mcp) - Live web access through residential proxies: scrape any page to clean Markdown, structured SERP search on three engines, site map and crawl, and… 🏅
 - [crawdar-mcp](https://github.com/eliottreich/crawdar-mcp) - Official hosted MCP server with an open-source stdio bridge for evidence-backed business discovery and lead-list research. Search by… 🏅
 - [serpdive-mcp](https://github.com/serpdive/serpdive-mcp) - Web search that returns extracted, answer-ready page content (url, title, date, text) instead of links. A Tavily alternative: same speed, 20.2%… 🏅
+- [OpenAny](https://github.com/siopenany/openany-mcp) - The B2A Gateway: give your agent access to models, data APIs, and tools to get real work done. 168+ models and 4,200+ APIs; pay per use, no subscriptions. Hosted MCP server at https://mcp.openany.si/ (no key needed to connect).
 
 ## Finance & Markets
 
