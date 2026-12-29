@@ -301,6 +301,7 @@ or published by the data provider itself. Every link resolved when added.
 ## People & Work
 
 - [Moxlade — Upwork Buyer Intelligence](https://buyer.moxlade.com) - Who the anonymous Upwork client behind a posting is, what they have paid, and market rates. Answers only; the corpus never leaves. Metered per… 🏅
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Search 250M+ B2B people and 80M+ companies, enrich contacts, and verify work emails; monthly data updates and a free tier, then from $29/month. 🏅
 
 ## Legend
 
